@@ -52,7 +52,7 @@ jobs:
                 "type": "section",
                 "text": {
                   "type": "mrkdwn",
-                  "text": "https://github.com/tidev/titanium-cli/releases/tag/v${{ steps.get-package-info.outputs.version }}"
+                  "text": "https://github.com/tidev/ioslib/releases/tag/v${{ steps.get-package-info.outputs.version }}"
                 }
               }
             ]
